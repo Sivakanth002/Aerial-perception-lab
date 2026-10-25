@@ -1,0 +1,5 @@
+backend/weights/yolo11n.pt filter=lfs diff=lfs merge=lfs -text
+backend/weights/yolov10s.pt filter=lfs diff=lfs merge=lfs -text
+backend/weights/yolo26n.pt filter=lfs diff=lfs merge=lfs -text
+backend/weights/yolo11s.pt filter=lfs diff=lfs merge=lfs -text
+backend/weights/yolo26s.pt filter=lfs diff=lfs merge=lfs -text
